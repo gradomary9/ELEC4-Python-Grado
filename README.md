@@ -66,6 +66,7 @@ python set1/p4/p4_exceptions.py
 | --- | --- |
 | [P5 - Student Information File System](set2/p5/) | Adds, lists, searches, and updates records stored in a text file. |
 | [P6 - Recursion Toolkit](set2/p6/) | Demonstrates recursive factorial, Fibonacci, summation, and list search. |
+| [P7 - Student Management System with Classes](set2/p7/) | Models students, a subject, and a section with validated private grades. |
 
 ### P5 - Student Information File System
 
@@ -94,3 +95,15 @@ python set2/p6/p6_recursion.py
 Fibonacci indexing starts at F(0). The program displays F(n) and the first n terms beginning at F(0).
 
 ![P6 terminal run showing factorial, Fibonacci, sum, and search](set2/p6/screenshots/p6-recursion-results.png)
+
+### P7 - Student Management System with Classes
+
+From the repository root, run:
+
+```powershell
+python set2/p7/p7_classes.py
+```
+
+The demo lists three students, updates one student, and shows how the grade setter rejects an invalid value.
+
+![P7 displaying the students before and after the update and rejecting an invalid grade](set2/p7/screenshots/p7-student-management.png)
