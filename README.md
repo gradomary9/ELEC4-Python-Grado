@@ -59,3 +59,25 @@ python set1/p4/p4_exceptions.py
 ![P4 handling invalid numbers and division by zero](set1/p4/screenshots/p4-invalid-number-division-by-zero.png)
 
 ![P4 handling a missing file and invalid menu choice](set1/p4/screenshots/p4-missing-file-invalid-menu.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [P5 - Student Information File System](set2/p5/) | Adds, lists, searches, and updates records stored in a text file. |
+
+### P5 - Student Information File System
+
+From the repository root, run:
+
+```powershell
+python set2/p5/p5_file_system.py
+```
+
+The program stores one sample record per line in [students.txt](set2/p5/students.txt).
+
+![P5 saving student records to students.txt](set2/p5/screenshots/p5-records-saved.png)
+
+![P5 loading the five records after restarting the program](set2/p5/screenshots/p5-reopened-records.png)
+
+![P5 finding a student by ID and saving an updated average](set2/p5/screenshots/p5-search-update.png)
