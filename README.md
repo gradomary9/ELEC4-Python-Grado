@@ -59,3 +59,64 @@ python set1/p4/p4_exceptions.py
 ![P4 handling invalid numbers and division by zero](set1/p4/screenshots/p4-invalid-number-division-by-zero.png)
 
 ![P4 handling a missing file and invalid menu choice](set1/p4/screenshots/p4-missing-file-invalid-menu.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [P5 - Student Information File System](set2/p5/) | Adds, lists, searches, and updates records stored in a text file. |
+| [P6 - Recursion Toolkit](set2/p6/) | Demonstrates recursive factorial, Fibonacci, summation, and list search. |
+| [P7 - Student Management System with Classes](set2/p7/) | Models students, a subject, and a section with validated private grades. |
+| [P8 - Inheritance and Polymorphism](set2/p8/) | Uses a shared parent and calls overridden introduction methods on a mixed list. |
+
+### P5 - Student Information File System
+
+From the repository root, run:
+
+```powershell
+python set2/p5/p5_file_system.py
+```
+
+The program stores one sample record per line in [students.txt](set2/p5/students.txt).
+
+![P5 saving student records to students.txt](set2/p5/screenshots/p5-records-saved.png)
+
+![P5 loading the five records after restarting the program](set2/p5/screenshots/p5-reopened-records.png)
+
+![P5 finding a student by ID and saving an updated average](set2/p5/screenshots/p5-search-update.png)
+
+### P6 - Recursion Toolkit
+
+From the repository root, run:
+
+```powershell
+python set2/p6/p6_recursion.py
+```
+
+Fibonacci indexing starts at F(0). The program displays F(n) and the first n terms beginning at F(0).
+
+![P6 terminal run showing factorial, Fibonacci, sum, and search](set2/p6/screenshots/p6-recursion-results.png)
+
+### P7 - Student Management System with Classes
+
+From the repository root, run:
+
+```powershell
+python set2/p7/p7_classes.py
+```
+
+The demo lists three students, updates one student, and shows how the grade setter rejects an invalid value.
+
+![P7 displaying the students before and after the update and rejecting an invalid grade](set2/p7/screenshots/p7-student-management.png)
+
+### P8 - Inheritance and Polymorphism
+
+From the repository root, run:
+
+```powershell
+python set2/p8/p8_inheritance.py
+```
+
+Student and Teacher inherit from Person. A single loop calls the appropriate introduce() method for each object.
+
+![P8 terminal output showing the person, student, and teacher introductions](set2/p8/screenshots/p8-inheritance-results.png)
