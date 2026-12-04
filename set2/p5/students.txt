@@ -1,0 +1,5 @@
+23-ln-01,Jubelle Pridas,IV-BSIT C,95.0
+23-ln-02,Ben 10,IV- BSIT C,88.0
+23-ln-03,Cara Davic,IV-BSIT C,91.0
+23-ln-04,Bini Mica,IV-BSIT C,87.0
+23-ln-05,Danny Boy,IV- BSIT C,93.0
