@@ -65,6 +65,7 @@ python set1/p4/p4_exceptions.py
 | Activity | Description |
 | --- | --- |
 | [P5 - Student Information File System](set2/p5/) | Adds, lists, searches, and updates records stored in a text file. |
+| [P6 - Recursion Toolkit](set2/p6/) | Demonstrates recursive factorial, Fibonacci, summation, and list search. |
 
 ### P5 - Student Information File System
 
@@ -81,3 +82,15 @@ The program stores one sample record per line in [students.txt](set2/p5/students
 ![P5 loading the five records after restarting the program](set2/p5/screenshots/p5-reopened-records.png)
 
 ![P5 finding a student by ID and saving an updated average](set2/p5/screenshots/p5-search-update.png)
+
+### P6 - Recursion Toolkit
+
+From the repository root, run:
+
+```powershell
+python set2/p6/p6_recursion.py
+```
+
+Fibonacci indexing starts at F(0). The program displays F(n) and the first n terms beginning at F(0).
+
+![P6 terminal run showing factorial, Fibonacci, sum, and search](set2/p6/screenshots/p6-recursion-results.png)
